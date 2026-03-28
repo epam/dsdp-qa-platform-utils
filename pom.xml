@@ -13,7 +13,7 @@
         <awaitility.version>4.3.0</awaitility.version>
         <junit-jupiter.version>5.11.1</junit-jupiter.version>
         <aspectj.version>1.9.20</aspectj.version>
-        <jackson.version>2.17.2</jackson.version>
+        <jackson.version>2.18.6</jackson.version>
         <jodd-util.version>6.0.1</jodd-util.version>
         <log4j-core.version>2.25.1</log4j-core.version>
         <assertj-core.version>3.27.4</assertj-core.version>

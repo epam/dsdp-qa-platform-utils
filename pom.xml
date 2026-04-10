@@ -15,7 +15,7 @@
         <aspectj.version>1.9.20</aspectj.version>
         <jackson.version>2.17.2</jackson.version>
         <jodd-util.version>6.0.1</jodd-util.version>
-        <log4j-core.version>2.25.1</log4j-core.version>
+        <log4j-core.version>2.25.4</log4j-core.version>
         <assertj-core.version>3.27.4</assertj-core.version>
         <lombok.version>1.18.34</lombok.version>
         <javafaker.version>1.0.2</javafaker.version>
